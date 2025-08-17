@@ -2,6 +2,11 @@
 
 
 
-Git init:
+Git init :
 This command is used to initialize a new local repository. It creates a new .git folder in the pc's local folder , which acts as a bridge between the PC and my remote github repository.
 
+Git add . :
+
+
+
+Git commit -m "Message" : 
