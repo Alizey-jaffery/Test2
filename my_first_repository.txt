@@ -1,0 +1,7 @@
+"In this repository , we are trying to push a local folder to github , and trying to understand how github works."
+
+
+
+Git init:
+This command is used to initialize a new local repository. It creates a new .git folder in the pc's local folder , which acts as a bridge between the PC and my remote github repository.
+
